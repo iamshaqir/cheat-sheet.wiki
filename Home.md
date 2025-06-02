@@ -1,1 +1,1 @@
-Welcome to the cheat-sheet wiki!
+This repository contains cheat sheet to get quick guide for various use cases I had throughout my experience.
