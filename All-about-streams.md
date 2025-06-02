@@ -5,9 +5,22 @@
 * They can be processed in parallel easily because there are no dependencies between elements.
 * Examples:`map()`, `filter()`, `flatMap()`, `forEach()`
 
+```
+List<String> words = Arrays.asList("apple", "banana", "cat", "dog", "elephant");
+List<String> upperCaseWords = words.stream()
+                                          .map(String::toUpperCase) // Stateless map
+                                          .collect(Collectors.toList());
+```
+
 ## Stateful Operations in Java Streams
 * A stateful operation in a Java Stream is one where the processing of an element depends on the state of the stream or the results of processing previous elements. This often involves maintaining some internal state.
 * The order of elements can matter.
 * They are harder to parallelize efficiently because of the dependencies between elements or the need to maintain a shared, mutable state.
 * Examples: distinct(), sorted(), limit(), skip(), reduce(), collect(). 
 (Note: reduce and collect can be considered stateful in their accumulation, but are designed to handle parallelism safely.)
+
+```
+List<Integer> sortedNumbers = numbers.stream()
+                                           .sorted() // Stateful operation
+                                           .collect(Collectors.toList());
+```
