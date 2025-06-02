@@ -1,4 +1,4 @@
-# [Stateless and Stateful Stream Processing](https://www.decodable.co/blog/stream-processing-stateless-vs-stateful)
+# Stateless and Stateful Stream Processing
 ## Stateless Operations in Java Streams
 * A stateless operation in a Java Stream is one where the processing of an element does not depend on the state of any other element that has passed through the stream or the state of the stream itself.
 * The result of processing one element doesn't affect how subsequent elements are processed
