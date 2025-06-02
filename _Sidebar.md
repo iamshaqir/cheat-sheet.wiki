@@ -1,2 +1,2 @@
-* All about streams
-  * [Stateless and Stateful Stream Processing](https://www.decodable.co/blog/stream-processing-stateless-vs-stateful)
+* Java Blogs
+  * [belief-driven-design](https://belief-driven-design.com/)
